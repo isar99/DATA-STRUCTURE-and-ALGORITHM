@@ -68,7 +68,7 @@ cold.left = fanta
 
 # drink.preorder(drink)
 # drink.inorder(drink)
-# drink.postorder(drink)
+# drink.postorder(drinkw)
 
 levelorder=drink.levelorder(hot)
 print(levelorder)
